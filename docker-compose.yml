@@ -1,7 +1,7 @@
 version: "3.9"
 
 services:
-  # 🧱 Zookeeper
+  #  Zookeeper
   zookeeper:
     image: confluentinc/cp-zookeeper:7.7.1
     container_name: zookeeper
@@ -13,7 +13,7 @@ services:
     networks:
       - micro-net
 
-  # ⚙️ Kafka
+  #  Kafka
   kafka:
     image: confluentinc/cp-kafka:7.7.1
     container_name: kafka
@@ -34,7 +34,7 @@ services:
     networks:
       - micro-net
 
-  # 🪙 Blockchain Indexer
+  #  Blockchain Indexer
   blockchain-indexer:
     build:
       context: ./blockchain-indexer
@@ -47,7 +47,7 @@ services:
     networks:
       - micro-net
 
-  # 🧮 Transaction Processor
+  #  Transaction Processor
   transaction-processor:
     build:
       context: ./transaction-processor
